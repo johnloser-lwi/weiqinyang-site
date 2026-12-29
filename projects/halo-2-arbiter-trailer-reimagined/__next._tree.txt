@@ -1,0 +1,13 @@
+:HL["/_next/static/chunks/3ybpwcsm_blj-.css","style"]
+:HC["/",""]
+:HL["/media/halo-2-case-01.jpg?v=1798566927913","image",{"imageSrcSet":"/media/halo-2-case-01-800x450.webp?v=1798566927913 800w, /media/halo-2-case-01-1600x900.webp?v=1798566927913 1600w, /media/halo-2-case-01-2560x1440.webp?v=1798566927913 2560w","imageSizes":"(min-width: 1200px) 1200px, 100vw"}]
+:HL["/media/halo-2-case-02.jpg?v=1798566928211","image",{"imageSrcSet":"/media/halo-2-case-02-800x450.webp?v=1798566928211 800w, /media/halo-2-case-02-1600x900.webp?v=1798566928211 1600w, /media/halo-2-case-02-2560x1440.webp?v=1798566928211 2560w","imageSizes":"(min-width: 1200px) 1200px, 100vw"}]
+:HL["/media/halo-2-case-03.png?v=1798566928335","image",{"imageSrcSet":"/media/halo-2-case-03-800x419.webp?v=1798566928335 800w, /media/halo-2-case-03-1600x838.webp?v=1798566928335 1600w, /media/halo-2-case-03-2560x1341.webp?v=1798566928335 2560w","imageSizes":"(min-width: 1200px) 1200px, 100vw"}]
+:HL["/media/halo-2-case-04.png?v=1798566928473","image",{"imageSrcSet":"/media/halo-2-case-04-800x430.webp?v=1798566928473 800w, /media/halo-2-case-04-1600x860.webp?v=1798566928473 1600w, /media/halo-2-case-04-2560x1376.webp?v=1798566928473 2560w","imageSizes":"(min-width: 1200px) 1200px, 100vw"}]
+:HL["/media/halo-2-case-05.png?v=1798566928640","image",{"imageSrcSet":"/media/halo-2-case-05-800x405.webp?v=1798566928640 800w, /media/halo-2-case-05-1600x811.webp?v=1798566928640 1600w, /media/halo-2-case-05-2560x1297.webp?v=1798566928640 2560w","imageSizes":"(min-width: 1200px) 1200px, 100vw"}]
+:HL["/media/halo-2-case-06.png?v=1798566928870","image",{"imageSrcSet":"/media/halo-2-case-06-800x430.webp?v=1798566928870 800w, /media/halo-2-case-06-1600x860.webp?v=1798566928870 1600w, /media/halo-2-case-06-2560x1377.webp?v=1798566928870 2560w","imageSizes":"(min-width: 1200px) 1200px, 100vw"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"halo-2-arbiter-trailer-reimagined","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"projects","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(site)","h":112,"c":"$Q2"}]]
+0:{"b":"QPG0cLM3-02hh4hWWNnyy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

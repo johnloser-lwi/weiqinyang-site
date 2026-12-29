@@ -1,0 +1,12 @@
+:HL["/_next/static/chunks/3ybpwcsm_blj-.css","style"]
+:HC["/",""]
+:HL["/media/zhajiang-mian-case-01.jpg?v=1798566929426","image",{"imageSrcSet":"/media/zhajiang-mian-case-01-800x450.webp?v=1798566929426 800w, /media/zhajiang-mian-case-01-1600x901.webp?v=1798566929426 1600w, /media/zhajiang-mian-case-01-2560x1441.webp?v=1798566929426 2560w","imageSizes":"(min-width: 1200px) 1200px, 100vw"}]
+:HL["/media/zhajiang-mian-case-02.png?v=1798566929719","image",{"imageSrcSet":"/media/zhajiang-mian-case-02-800x450.webp?v=1798566929719 800w, /media/zhajiang-mian-case-02-1600x900.webp?v=1798566929719 1600w, /media/zhajiang-mian-case-02-2560x1440.webp?v=1798566929719 2560w","imageSizes":"(min-width: 1200px) 1200px, 100vw"}]
+:HL["/media/zhajiang-mian-case-03.png?v=1798566930038","image",{"imageSrcSet":"/media/zhajiang-mian-case-03-800x450.webp?v=1798566930038 800w, /media/zhajiang-mian-case-03-1600x900.webp?v=1798566930038 1600w, /media/zhajiang-mian-case-03-2560x1440.webp?v=1798566930038 2560w","imageSizes":"(min-width: 1200px) 1200px, 100vw"}]
+:HL["/media/zhajiang-mian-case-04.png?v=1798566930418","image",{"imageSrcSet":"/media/zhajiang-mian-case-04-800x450.webp?v=1798566930418 800w, /media/zhajiang-mian-case-04-1600x900.webp?v=1798566930418 1600w, /media/zhajiang-mian-case-04-2560x1440.webp?v=1798566930418 2560w","imageSizes":"(min-width: 1200px) 1200px, 100vw"}]
+:HL["/media/zhajiang-mian-case-05.png?v=1798566930554","image",{"imageSrcSet":"/media/zhajiang-mian-case-05-800x427.webp?v=1798566930554 800w, /media/zhajiang-mian-case-05-1600x855.webp?v=1798566930554 1600w, /media/zhajiang-mian-case-05-2560x1367.webp?v=1798566930554 2560w","imageSizes":"(min-width: 1200px) 1200px, 100vw"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"how-to-make-beijing-zhajiang-mian","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"projects","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(site)","h":112,"c":"$Q2"}]]
+0:{"b":"QPG0cLM3-02hh4hWWNnyy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
